@@ -1,0 +1,5 @@
+{"instruction": "Classify this support ticket: 'My invoice shows a double charge.'", "response": "billing"}
+{"instruction": "Classify this support ticket: 'The app crashes on startup.'", "response": "technical"}
+{"instruction": "Classify this support ticket: 'I forgot my password.'", "response": "account"}
+{"instruction": "Classify this support ticket: 'My parcel has not arrived.'", "response": "shipping"}
+{"instruction": "What is LoRA in one sentence?", "response": "LoRA fine-tunes a model by training small low-rank adapter matrices while the base weights stay frozen."}
