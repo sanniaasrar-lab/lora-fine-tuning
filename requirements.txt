@@ -1,0 +1,10 @@
+# Offline demo + tests (no GPU, no API key)
+numpy>=1.24
+
+# Real LLM fine-tuning (finetune_llm.py) — install separately on a GPU machine:
+# torch
+# transformers
+# peft
+# trl
+# datasets
+# accelerate
